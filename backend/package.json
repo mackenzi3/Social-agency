@@ -1,5 +1,5 @@
 {
-  "name": "social-agency-payments",
+  "name": "social-agency-backend",
   "version": "1.0.0",
   "description": "Backend for Social-Agency payment processing",
   "main": "index.js",

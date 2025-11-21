@@ -55,5 +55,5 @@ app.post('/api/initiate-payment', async (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
+    console.log(`Backend server running on port ${PORT}`);
 });
